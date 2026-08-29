@@ -1,0 +1,15 @@
+{
+  "minecraft:recipes/building_blocks/oak_planks": {
+    "criteria": {
+      "has_log": "2026-08-16 01:44:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "forest": "2026-08-16 01:44:35 +0000",
+      "forest_hills": "2026-08-16 01:43:37 +0000"
+    },
+    "done": false
+  }
+}
